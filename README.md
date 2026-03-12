@@ -9,6 +9,9 @@
 - **Default TWAI pins:** TX = GPIO 0, RX = GPIO 1 (change in code or Kconfig if needed).
 - For quick loopback tests you can short TX and RX (no transceiver).
 
+## APP REPO
+   
+
 ## Build and flash
 
 1. Set target and build:
