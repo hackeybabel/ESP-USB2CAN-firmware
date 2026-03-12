@@ -10,7 +10,8 @@
 - For quick loopback tests you can short TX and RX (no transceiver).
 
 ## APP REPO
-   
+
+   https://github.com/hackeybabel/ESP-USB2CAN-app
 
 ## Build and flash
 
