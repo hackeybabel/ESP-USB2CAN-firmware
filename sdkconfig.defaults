@@ -1,0 +1,6 @@
+# Target ESP32-C3 for USB Serial/JTAG and TWAI (CAN)
+CONFIG_IDF_TARGET="esp32c3"
+
+# Optional: use UART for console so USB can be dedicated to the bridge protocol
+# CONFIG_ESP_CONSOLE_UART_DEFAULT
+# CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG

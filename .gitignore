@@ -1,0 +1,26 @@
+# ESP-IDF build output
+build/
+build_*_*/
+
+# Generated config (keep sdkconfig.defaults)
+sdkconfig
+sdkconfig.old
+
+# Component manager
+managed_components/
+dependencies.lock
+
+# IDE / editor / tools
+.cache/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: build summaries
+build_summary_*.xml
